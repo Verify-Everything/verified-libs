@@ -11,9 +11,9 @@ Strength = weakest per-function label (full-correctness > safety-contracts > no-
 
 | Library | Tool | Version | Proved | Sorries | Extra-axiom thms | Axioms | Skipped | Functions | Progress | Strength | Entry | Run |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| crc32fast | lean-aeneas | 1.5.3 | 1151/1151 | 0 | 0 | 0 | 0 | 46/46 | complete | full-correctness | candidate (5/10) | 2026-11-30T15:59:30Z |
-| percent-encoding | lean-aeneas | 2.3.2 | 123/123 | 0 | 0 | 0 | 1 | 28/33 | open: 5 functions | unlabelled | candidate (2/10) | 2026-11-30T16:04:54Z |
-| semver | lean-aeneas | 1.0.28 | 145/145 | 0 | 0 | 0 | 0 | 28/116 | open: 88 functions | unlabelled | candidate (2/10) | 2026-11-30T16:07:37Z |
+| crc32fast | lean-aeneas | 1.5.3 | 1151/1151 | 0 | 0 | 0 | 0 | 46/46 | complete | full-correctness | candidate (5/10) | 2026-12-07T16:05:39Z |
+| percent-encoding | lean-aeneas | 2.3.2 | 123/123 | 0 | 0 | 0 | 1 | 28/33 | open: 5 functions | unlabelled | candidate (2/10) | 2026-12-07T16:13:15Z |
+| semver | lean-aeneas | 1.0.28 | 145/145 | 0 | 0 | 0 | 0 | 28/116 | open: 88 functions | unlabelled | candidate (2/10) | 2026-12-07T16:18:03Z |
 
 ## percent-encoding: open functions (5 of 33)
 
